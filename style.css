@@ -1,0 +1,47 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.app-logo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+body{
+    padding:2px;
+    font-family: 'roboto',sans-serif;
+    
+}
+.select{
+    margin-top: 20px;
+    display: flex;
+  justify-content: space-between;
+    gap:20px;   
+}
+main{
+    margin-top:10px;
+}
+
+main h4{
+    text-align: center;
+    font-size: 1.9rem;
+   
+}
+main p{
+     text-align: center;
+    line-height: 2;
+}
+form{
+    display:flex;
+    flex-direction: column;
+    gap:12px;
+    width:12%;
+    margin-left:auto;
+}
+form input{
+    border-radius: 5px;
+    outline:none;
+    border:0;
+}
